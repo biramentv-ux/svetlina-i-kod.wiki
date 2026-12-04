@@ -5,7 +5,8 @@
 ### За ученици
 
 - [[🏠 Начало|Home]]
-- [[⚡ Идентичност|Brand-Identity]]
+- [[⚡ Идентичност|Brand-Identity]]$
+- [[🌌 DYRAXIUM 2.0|DYRAXIUM-2.0]]
 - [[🚀 Първи стъпки|Getting-Started]]
 - [[🎓 Курсове|Courses]]
 - [[📚 Учебни инструменти|Learning-Tools]]

@@ -1,0 +1,22 @@
+## 🌟 Светлина и код
+
+**[🌐 Отвори школата](https://shkola.dyrakarmy.eu/)**
+
+### За ученици
+
+- [[🏠 Начало|Home]]
+- [[🚀 Първи стъпки|Getting-Started]]
+- [[🎓 Курсове|Courses]]
+- [[📚 Учебни инструменти|Learning-Tools]]
+- [[🌍 Езици|Languages]]
+- [[❓ Въпроси|FAQ]]
+
+### За разработчици
+
+- [[💻 Инсталиране|Installation]]
+- [[🏗️ Архитектура|Architecture]]
+- [[🧑‍💻 Разработка|Development-Guide]]
+- [[🚀 Публикуване|Deployment]]
+- [[🤝 Принос|Contributing]]
+
+[GitHub хранилище](https://github.com/biramentv-ux/svetlina-i-kod)

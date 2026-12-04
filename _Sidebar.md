@@ -1,10 +1,11 @@
-## 🌟 Светлина и код
+## ⚡ DYRAXIUM
 
 **[🌐 Отвори школата](https://shkola.dyrakarmy.eu/)**
 
 ### За ученици
 
 - [[🏠 Начало|Home]]
+- [[⚡ Идентичност|Brand-Identity]]
 - [[🚀 Първи стъпки|Getting-Started]]
 - [[🎓 Курсове|Courses]]
 - [[📚 Учебни инструменти|Learning-Tools]]

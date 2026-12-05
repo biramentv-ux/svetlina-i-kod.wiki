@@ -9,6 +9,7 @@
 - [[🌌 DYRAXIUM 2.0|DYRAXIUM-2.0]]
 - [[🚀 Първи стъпки|Getting-Started]]
 - [[🎓 Курсове|Courses]]
+- [[🧭 Академична програма|Academic-Roadmap]]
 - [[📚 Учебни инструменти|Learning-Tools]]
 - [[🌍 Езици|Languages]]
 - [[❓ Въпроси|FAQ]]
